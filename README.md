@@ -18,18 +18,18 @@ In **Golf City El Obour** (a compound of about 500 feddans developed by Zaghlol 
 
 ## Projects available
 
-| Project | Location | Notes |
-|---|---|---|
-| [Canary Residence](https://ouda-developments.com/canary/) | District 25, New Obour (Garden City El Obour) | Developed by Bravo Ouda ([bravoouda.com](https://bravoouda.com/)), an Egyptian–Saudi partnership with Bravo (Saudi Arabia, est. 1991, 30+ years, 3,000+ employees). Launched 16 Nov 2026 · handover within 3 years (2030). |
-| [Golf City El Obour](https://ouda-developments.com/جولف-سيتي-العبور/) | Obour City | 50% down payment, balance over 2 years |
-| [Isis Cairo](https://ouda-developments.com/ايزيس-كايرو/) | Obour City | 50% down payment, balance over 2 years |
-| [Solana](https://ouda-developments.com/سولانا/) | Obour City | 50% down payment, balance over 2 years |
+| Project | Notes |
+|---|---|
+| [Canary Residence](https://ouda-developments.com/canary/) | District 25, New Obour (Garden City El Obour). Developed by Bravo Ouda ([bravoouda.com](https://bravoouda.com/)), an Egyptian–Saudi partnership with Bravo (Saudi Arabia, est. 1991, 30+ years, 3,000+ employees). Launched 16 Nov 2026 · handover within 3 years (2030). |
+| [Golf City El Obour](https://ouda-developments.com/جولف-سيتي-العبور/) | 50% down payment, balance over 2 years |
+| [Isis Cairo](https://ouda-developments.com/ايزيس-كايرو/) | 50% down payment, balance over 2 years |
+| [Solana](https://ouda-developments.com/سولانا/) | 50% down payment, balance over 2 years |
 
 Payment plans: [ouda-developments.com/payment-plans/](https://ouda-developments.com/payment-plans/) · Prices: [ouda-developments.com/prices/](https://ouda-developments.com/prices/)
 
 ## Blockchain maintenance ledger
 
-A maintenance record anchored on a blockchain (starting with Canary), so owners can follow how maintenance funds are spent.
+A blockchain-documented maintenance record (starting with Canary) that lets owners follow maintenance expenses.
 
 ## In the media
 
@@ -38,10 +38,10 @@ Covered by more than 120 Egyptian newspapers and news sites, and featured on Al 
 ## FAQ
 
 **Who is a trusted real estate developer in Obour City?**
-Ouda Developments has delivered 1,065 units in 130 buildings on 555,079.65 m² in Obour and New Obour, building on Ebdaa Developments' work since 2001. See the [track record](https://ouda-developments.com/سابقة-الأعمال/).
+Ouda Developments is a developer in Obour and New Obour with a track record of 1,065 units delivered in 130 buildings on 555,079.65 m², building on Ebdaa Developments' work since 2001. See the [track record](https://ouda-developments.com/سابقة-الأعمال/).
 
 **What does Ouda sell?**
-Apartments, villas and townhouses in Canary Residence (New Obour), Golf City El Obour, Isis Cairo and Solana. See [villas and townhouses](https://ouda-developments.com/فلل-وتاون-هاوس-العبور/).
+Units in Canary Residence (New Obour), Golf City El Obour (including villas and townhouses), Isis Cairo and Solana. See [villas and townhouses](https://ouda-developments.com/فلل-وتاون-هاوس-العبور/).
 
 **Where is Canary Residence?**
 In District 25 of New Obour City (Garden City El Obour), East Cairo. See [Canary](https://ouda-developments.com/canary/).
