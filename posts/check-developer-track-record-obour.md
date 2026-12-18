@@ -26,7 +26,7 @@ A building's value depends on maintenance after handover. Ask how the maintenanc
 
 ## Ouda's record
 
-Ouda Developments was founded in 2019 and builds on the work of Ebdaa Developments, started in Obour City in 2001 by Eng. Khaled Ouda. Together they have delivered **1,065 units in 130 buildings on 555,079.65 m²**, and Ouda developed and built more than **200 feddans inside Golf City El Obour** (a compound of about 500 feddans developed by Zaghlol Group).
+Ouda Developments was founded in 2019 and builds on the work of Ebdaa Developments, started in Obour City in 2001 by Eng. Khaled Ouda. The track record: **1,065 units delivered in 130 buildings on 555,079.65 m²**. Ouda also developed and built more than **200 feddans inside Golf City El Obour** (a compound of about 500 feddans developed by Zaghlol Group).
 
 See the full record: [ouda-developments.com/سابقة-الأعمال/](https://ouda-developments.com/سابقة-الأعمال/) · Projects available now: [ouda-developments.com](https://ouda-developments.com/)
 
