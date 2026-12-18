@@ -6,12 +6,11 @@ In most residential compounds, owners pay a maintenance deposit and then have li
 
 ## What Ouda is doing differently
 
-Starting with **[Canary Residence](https://ouda-developments.com/canary/)** in District 25 of New Obour City (Garden City El Obour), Ouda is introducing a **maintenance record anchored on a blockchain**. Each maintenance expense is logged, and the record cannot be quietly edited later. Owners can follow maintenance spending over time.
+Starting with **[Canary Residence](https://ouda-developments.com/canary/)** in District 25 of New Obour City (Garden City El Obour), Ouda is introducing a **blockchain-documented maintenance record** that lets owners follow maintenance expenses.
 
 ## Why it matters for buyers
 
-- **Transparency:** owners see where maintenance money goes.
-- **Fewer disputes:** a shared record replaces "he said, she said".
+- **Transparency:** owners can follow how maintenance money is spent.
 - **A long-term view:** the condition of a building depends on maintenance for decades after handover, not only on the day of delivery.
 
 ## About Canary Residence
